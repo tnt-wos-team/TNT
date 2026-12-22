@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>شرح أحداث اللعبة - تحالف TNT</title>
+<meta name="claude:search" content="A fan guide with strategy and growth tips, to Whiteout Survival events for the TNT alliance. Short explanations and simple diagrams for Bear Hunt, Crazy Joe, Foundry, castle battles and more, in Arabic, English and Chinese.">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef4f8;--card:#fff;--ink:#14263a;--ac:#c2570c;--line:#c9d8e4;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0c1622;--card:#152536;--ink:#e8f1f8;--ac:#ff9b45;--line:#2b425a}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0c1622;--card:#152536;--ink:#e8f1f8;--ac:#ff9b45;--line:#2b425a}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 Cairo,Tahoma,sans-serif}
+main{max-width:640px;margin:auto;padding:14px}
+h1{color:var(--ac);text-align:center;margin:8px 0;font-weight:900}
+nav{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:8px 0}
+button{font:inherit;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:20px;padding:4px 14px}
+button.on{border-color:var(--ac);color:var(--ac);font-weight:700}
+svg{width:100%;height:auto;display:block}
+nav#menu{z-index:2;flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;white-space:nowrap;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);padding:6px 0}
+section{box-shadow:0 6px 18px #0002;border-top:4px solid var(--ac)!important;scroll-margin-top:110px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 16px 10px;margin:12px 0}
+h2{color:var(--ac);margin:8px 0}
+.d{display:flex;gap:6px;text-align:center;margin:8px 0}
+.d div{flex:1;border:2px dashed var(--line);border-radius:10px;padding:8px 2px;font-size:13px}
+.d b{display:block;font-size:24px}
+</style>
+</head>
+<body>
+<main>
+<svg viewBox="0 0 320 130" style="border-radius:14px"><rect width="320" height="130" fill="#102a47"/><circle cx="265" cy="28" r="13" fill="#ffd9a0"/><path d="M0 100L60 35L120 95L215 25L320 105V130H0Z" fill="#587fa6"/><path d="M110 115V70h12v-12h12v12h14V45h24v25h14V58h12v12h12v45Z" fill="#22364d"/><circle cx="160" cy="92" r="11" fill="#ff9b45"/><path d="M0 112Q80 98 160 114T320 106V130H0Z" fill="#eaf4fb"/><path d="M45 110V50" stroke="#ddd" stroke-width="3"/><path d="M47 52h44l-9 12 9 12H47Z" fill="#c2390c"/><text x="66" y="69" font-size="15" font-weight="900" fill="#fff" text-anchor="middle">TNT</text></svg>
+<h1 id="t"></h1>
+<nav id="lang"></nav>
+<nav id="menu"></nav>
+<div id="out"></div>
+</main>
+<script>
+const L=["ar","en","zh"];
+const T=["شرح أحداث اللعبة | تحالف TNT","Event Guide | TNT Alliance","活动攻略 | TNT联盟"];
+const S=[
+{i:"🐻",n:["صيد الدب","Bear Hunt","猎熊"],
+d:[["🛡️",["مشاة 10%","Infantry 10%","盾兵 10%"]],["🔱",["رماح 10%","Lancers 10%","矛兵 10%"]],["🏹",["سهام 80%","Marksmen 80%","射手 80%"]]],
+p:[["تشكيلة قائد الـ Rally المقترحة فوق. المنضمين يزودوا الرماة على قد ما يقدروا.","Suggested rally leader mix is above. Joiners should send mostly marksmen.","上图为集结队长推荐兵种比例。加入者尽量多派射手。"],
+["وانت منضم: مهارة أول بطل هي المهمة. حط جيسي (Jessie) أو جاسر (Jasser) أو سيو-يون (Seo-yoon) في أول خانة.","When joining, the first hero matters: put Jessie, Jasser or Seo-yoon in the first slot.","加入集结时第一个英雄最关键：首位放 Jessie、Jasser 或 Seo-yoon。"],
+["تغيير الأبطال: افتح شاشة الإرسال، دوس على خانة البطل، اختار البديل، واحفظ التشكيلة.","To change heroes: open the march screen, tap a hero slot, pick another, then save the preset.","更换英雄：打开出征界面，点英雄栏位，选择替换，然后保存编队。"],
+["جهز فخ الدب قبل الحدث وانضم لأكبر عدد من الـ Rally.","Upgrade the trap beforehand and join as many rallies as you can.","活动前强化陷阱，尽量多参加集结。"],
+["قبل الحدث: فعّل أي بونص هجوم متاح، وخلي فرقك كلها راجعة وفاضية.","Before it starts: use available attack buffs and recall all marches.","开始前：开启可用的攻击增益，召回所有队伍。"],
+["الخسارة: ابعت كل Rally بأقوى رماة، وانضم بأسرع ما يمكن.","Send your strongest marksmen and join rallies quickly.","派出最强射手，尽快加入集结。"]]},
+{i:"🤪",n:["جو المجنون","Crazy Joe","疯狂乔伊"],
+d:[["🏠",["مدينتك","Your city","你的城市"]],["➡️🛡️",["تعزيز","Reinforce","增援"]],["🏘️",["زميلك","Ally","盟友"]]],
+p:[["قطاع طرق بيهجموا على موجات على مدن الأعضاء ومقر التحالف.","Bandits attack member cities and the alliance HQ in waves.","匪徒分波进攻成员城市和联盟总部。"],
+["ابعت قواتك تعزز زمايلك الأونلاين، واتبع تعليمات القائد.","Send troops to reinforce online allies and follow your leader’s calls.","派兵增援在线盟友，听从指挥。"],
+["الموجات بتزيد صعوبة، فاتفقوا مين يعزز مين قبل البداية.","Waves get harder, so agree on reinforcement partners first.","波次越来越难，开始前约好互相增援的对象。"],
+["خليك أونلاين وقت الحدث لو تقدر، وراجع المستشفى بين الموجات.","Stay online if you can and check the infirmary between waves.","尽量在线，波次间检查医院。"]]},
+{i:"⚒️",n:["مسبكة الأسلحة","Foundry Battle","兵工厂争夺战"],
+d:[["🏭",["المسبك","Foundry","兵工厂"]],["🔧",["المباني","Buildings","建筑"]],["⚡",["نقل","Teleport","迁城"]]],
+p:[["معركة بين تحالفين على المباني والنقط.","Two alliances fight over buildings and points.","两个联盟争夺建筑和积分。"],
+["وزعوا الأدوار قبلها، ووفر النقل السريع (Teleport) للحظة المناسبة.","Assign roles early and save teleports for key moments.","提前分工，把迁城留到关键时刻。"],
+["سجلوا مع التحالف بدري، وكل لاعب يعرف مبناه.","Register early and give every player a building.","提前报名，每人分配一个建筑。"],
+["الأقوى يمسك المباني المهمة، والباقي يجمع النقط ويعزز.","Strongest players take key buildings; others score and reinforce.","强者控制关键建筑，其他人拿分和增援。"]]},
+{i:"🏰",n:["حرب القلاع والحصون","Castle & Fortress Battles","王城与要塞战"],
+d:[["🏯",["حصن","Fortress","要塞"]],["🏰",["القلعة","Castle","王城"]],["🚩",["دفاع","Garrison","驻防"]]],
+p:[["حرب الحصون غالباً كل جمعة، وحرب قلعة الشمس ليها موعد في تقويم اللعبة.","Fortress battles are usually on Fridays; check the calendar for Sunfire Castle.","要塞战通常在周五；王城战时间请看游戏日历。"],
+["قسموا الفرق: هجوم Rally، ودفاع، وتعزيز. وخلي المستشفى فيها مكان.","Split into rally, garrison and reinforcement teams. Keep infirmary space.","分为集结、驻防和增援队伍。医院要留空位。"],
+["فعّل الدرع لو مش مشارك وقت المعركة.","Use a shield if you are not taking part.","不参战时请开护盾。"],
+["اتبع قائد المعركة، ومتهاجمش لوحدك.","Follow the battle caller; don’t attack alone.","听从指挥，不要单独进攻。"]]},
+{i:"❄️",n:["كاسر الثلوج","Snowbusters","扫雪活动"],
+p:[["نفذ مهام الحدث أول بأول واستلم المكافآت قبل ما يخلص.","Do the event tasks daily and claim rewards before it ends.","每天完成活动任务，结束前领取奖励。"],
+["التفاصيل بتتغير، فراجع زرار الشرح (!) جوه الحدث.","Rules can change, so read the in-event help button.","规则可能变化，请查看活动内的说明。"],
+["بتستخدم الوقود عشان تكسر التلج وتلاقي ناجين وأشياء. الوقود بيتجدد 12 نقطة كل 5 دقايق.","Use fuel to clear snow and find survivors and items. Fuel regenerates 12 every 5 minutes.","消耗燃料清雪，寻找幸存者和物品。每5分钟恢复12点燃料。"],
+["اجمع الفحم لتقوية النار، والنجوم بتفتح مظاهر (Skins). استهلك الوقود المفتوح قبل نهاية الحدث.","Coal upgrades the fire; stars unlock skins. Use opened fuel before the event ends.","煤炭升级火堆，星星解锁皮肤。活动结束前用完燃料。"]]},
+{i:"🎣",n:["صيد السمك","Fishing Tournament","钓鱼大赛"],
+p:[["استخدم محاولاتك كلها ومتسيبهاش تضيع.","Use all your attempts; don’t waste them.","用完所有次数，不要浪费。"],
+["اجمع السمك النادر وفعّل Power Cast لما شروطه تتحقق.","Aim for rare fish and activate Power Cast when its conditions are met.","争取稀有鱼，条件满足时使用强力抛竿。"],
+["اضغط وحرك الخطاف وهو نازل بعيد عن العوائق، وهو طالع يمسك السمك.","Steer the hook past obstacles going down; catch fish coming up.","下钩时避开障碍，收线时抓鱼。"],
+["طور الخيط عشان توصل لعمق أكبر، واستخدم الطُعم المجاني قبل ما يتملي.","Upgrade the line to go deeper and use free bait before it caps.","升级鱼线钓得更深，免费鱼饵满之前用掉。"]]},
+{i:"⚔️",n:["رفقاء السلاح","Brothers in Arms","并肩作战"],
+p:[["حدث قتال لمدة يومين (جمعة وسبت) كل 4 أسابيع. النقط من قتل أو إصابة قوات لاعبين من نفس السيرفر.","A 2-day kill event (Fri–Sat) every 4 weeks. Points come from killing or wounding troops of players in your state.","每4周一次，周五周六共两天。击杀或重伤同州玩家的部队得分。"],
+["مش هتشارك؟ فعّل الدرع قبل ما يبدأ.","Not joining? Shield up before it starts.","不参加就提前开护盾。"],
+["هجوم المدن خطر: لو خسرت ممكن تفقد حوالي 35% من الفرقة نهائي.","City attacks are risky: a failed attack can cost about 35% of the march for good.","攻城风险高：进攻失败可能永久损失约35%部队。"],
+["التزم بقوانين السيرفر واتفاقيات NAP، وخلي مكان في المستشفى.","Follow state rules and NAP deals; keep infirmary space.","遵守本州规则和NAP协议，医院留空位。"]]},
+{i:"🧠",n:['نصايح استراتيجية', 'Strategy Tips', '战术建议'],
+p:[['الدرع قبل النوم في أيام SvS ورفقاء السلاح.', 'Shield before sleeping during SvS and Brothers in Arms.', 'SvS和并肩作战期间，睡前开护盾。'],['استكشف (Scout) قبل أي هجوم، ومتهاجمش من غير ما تعرف قوة الخصم.', 'Scout before attacking; know the enemy first.', '进攻前先侦查。'],['رجّع قواتك أو ابعتها تجمع بدل ما تفضل مكشوفة.', 'Don’t leave troops exposed in your city.', '不要让部队在城里暴露挨打。'],['خلي تشكيلة محفوظة للهجوم وواحدة للدفاع وواحدة للدب.', 'Save separate presets for attack, defence and Bear Hunt.', '分别保存进攻、防守和猎熊编队。'],['التزم باتفاقيات NAP وكلام قادة التحالف.', 'Respect NAP deals and your leaders’ calls.', '遵守NAP协议和指挥安排。']]},
+{i:"🌱",n:['نصايح للنمو', 'Growth Tips', '发展建议'],
+p:[['الفرن أولاً: هو اللي بيفتح المباني والمميزات.', 'Furnace first: it unlocks buildings and features.', '优先升级大熔炉，它解锁建筑和功能。'],['متسيبش البناء أو البحث أو التدريب واقف.', 'Never leave building, research or training idle.', '建造、研究、训练队列不要空闲。'],['وفر التسريعات لأيام النقط في SvS والأحداث.', 'Save speedups for event scoring days.', '把加速道具留到活动积分日使用。'],['ركز على أبطال قليلين بدل ما توزع الموارد على الكل.', 'Focus on a few heroes instead of spreading resources.', '集中培养少数英雄。'],['قبل النوم ابعت الفرق تجمع أطول مدة.', 'Send long gathering marches before sleep.', '睡前派出长时间采集队伍。'],['استلم المكافآت اليومية وأكواد الهدايا الرسمية.', 'Claim daily rewards and official gift codes.', '领取每日奖励和官方礼包码。']]}
+];
+let l=0;
+const art=(e,i)=>`<svg viewBox="0 0 320 140" role="img" aria-label="${e}"><rect width="320" height="140" rx="12" fill="#1d3b5c"/><circle cx="270" cy="30" r="14" fill="#ffd9a0"/><path d="M0 110L70 40L130 105L200 30L320 115V140H0Z" fill="#6f93b5"/><path d="M0 118Q90 92 170 118T320 108V140H0Z" fill="#eaf4fb"/><circle cx="160" cy="92" r="38" fill="#ff9b45" opacity=".45"/><text x="160" y="112" font-size="56" text-anchor="middle">${e}</text><g fill="#fff">${[20,55,95,140,185,230,300].map((x,k)=>`<circle cx="${x}" cy="${15+(k*23+i*11)%60}" r="2"/>`).join("")}</g></svg>`;
+const $=id=>document.getElementById(id);
+function draw(){
+document.documentElement.lang=L[l];
+document.documentElement.dir=l?"ltr":"rtl";
+$("t").textContent=T[l];
+$("lang").innerHTML=["العربية","English","中文"].map((x,i)=>`<button class="${i==l?"on":""}" data-l="${i}">${x}</button>`).join("");
+$("menu").innerHTML=S.map((s,i)=>`<button data-s="${i}">${s.i} ${s.n[l]}</button>`).join("");
+$("out").innerHTML=S.map((s,i)=>`<section id="s${i}"><h2>${s.i} ${s.n[l]}</h2>${art(s.i,i)}${s.d?`<div class="d">${s.d.map(d=>`<div><b>${d[0]}</b>${d[1][l]}</div>`).join("")}</div>`:""}<ul>${s.p.map(p=>`<li>${p[l]}</li>`).join("")}</ul></section>`).join("");
+}
+document.addEventListener("click",e=>{
+const d=e.target.dataset;
+if(d.l){l=+d.l;draw()}
+if(d.s)$("s"+d.s).scrollIntoView({behavior:"smooth"});
+});
+draw();
+</script>
+</body>
+</html>
